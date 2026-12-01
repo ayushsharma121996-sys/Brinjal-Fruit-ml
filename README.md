@@ -1,3 +1,13 @@
+---
+title: Brinjal Fruit Disease Classifier
+emoji: 🍆
+colorFrom: purple
+colorTo: green
+sdk: streamlit
+app_file: app.py
+pinned: false
+---
+
 # Brinjal (Eggplant) Fruit Disease Classification
 
 Multi-model deep learning pipeline and interactive Streamlit web application for classifying brinjal diseases across 5 categories:
