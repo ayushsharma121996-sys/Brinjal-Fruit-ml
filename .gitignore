@@ -1,0 +1,16 @@
+# Local dataset folders (too large for GitHub)
+train/
+test/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
